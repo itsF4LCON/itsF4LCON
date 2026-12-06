@@ -13,10 +13,6 @@
 ### About
 <p>Self-taught developer from Belgium studying cybersecurity, coding since I was 12.</p>
 
-### Stack
-
-<p>Rust · Python · Cloudflare Workers · D1 · WebRTC · Swift · JavaScript</p>
-
 ### Now
 
 <p>Benchmarked <a href="https://github.com/itsF4LCON/swordfish">swordfish</a> against gitleaks (<a href="https://github.com/itsF4LCON/swordfish/tree/main/bench/accuracy">results</a>) · next: scoring its leak timelines · building Stoop, a recon toolkit in Rust · building Basilisk, a self hosted Minecraft server platform in Rust (agent, web panel, relay)</p>
