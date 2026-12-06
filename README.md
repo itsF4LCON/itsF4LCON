@@ -15,7 +15,7 @@
 
 ### Now
 
-<p>Benchmarked <a href="https://github.com/itsF4LCON/swordfish">swordfish</a> against gitleaks (<a href="https://github.com/itsF4LCON/swordfish/tree/main/bench/accuracy">results</a>) · next: scoring its leak timelines · building Stoop, a recon toolkit in Rust · building Basilisk, a self hosted Minecraft server platform in Rust (agent, web panel, relay)</p>
+<p>Added leak timeline scoring and tightened rule precision/recall in <a href="https://github.com/itsF4LCON/swordfish">swordfish</a> (94.3% recall, 99.5% precision, 100% timeline accuracy; <a href="https://github.com/itsF4LCON/swordfish/tree/main/bench/accuracy">benchmark</a>) · next: reflog &amp; dangling objects (v0.2) · building Stoop, a recon toolkit in Rust · building Basilisk, a self hosted Minecraft server platform in Rust (agent, web panel, relay)</p>
 
 ### Contact
 
