@@ -15,7 +15,7 @@
 
 ### Now
 
-<p>Added leak timeline scoring and tightened rule precision/recall in <a href="https://github.com/itsF4LCON/swordfish">swordfish</a> (94.3% recall, 99.5% precision, 100% timeline accuracy; <a href="https://github.com/itsF4LCON/swordfish/tree/main/bench/accuracy">benchmark</a>) · next: reflog &amp; dangling objects (v0.2) </p>
+<p>Mostly doing Bug Bounties on <a href="https://app.intigriti.com/researcher/profile/itsf4lcon">Intigriti</a>, while working on a few other projects.</p>
 
 ### Contact
 
